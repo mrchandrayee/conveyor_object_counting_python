@@ -1,0 +1,46 @@
+{
+  "roi": [
+    [
+      0.05,
+      0.08
+    ],
+    [
+      0.95,
+      0.08
+    ],
+    [
+      0.95,
+      0.92
+    ],
+    [
+      0.05,
+      0.92
+    ]
+  ],
+  "count_line": 0.5,
+  "min_area": 90,
+  "max_area": 12000,
+  "yellow_hsv_lower": [
+    12,
+    65,
+    65
+  ],
+  "yellow_hsv_upper": [
+    42,
+    255,
+    255
+  ],
+  "orange_hsv_lower": [
+    3,
+    85,
+    70
+  ],
+  "orange_hsv_upper": [
+    18,
+    255,
+    255
+  ],
+  "blur_kernel": 5,
+  "max_track_distance": 65,
+  "max_missed_frames": 10
+}
